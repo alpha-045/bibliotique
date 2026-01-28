@@ -1,0 +1,58 @@
+[
+    {
+        "NumLivre": 17,
+        "titrelivre": "PHP",
+        "numtheme": 1,
+        "anneedition": "2025-06-13",
+        "photo": "Screenshot 2025-06-10 011232.png"
+    },
+    {
+        "NumLivre": 18,
+        "titrelivre": "PHP & MYSQL",
+        "numtheme": 1,
+        "anneedition": "2025-06-20",
+        "photo": "1200x630wz.png"
+    },
+    {
+        "NumLivre": 19,
+        "titrelivre": "PYTHON",
+        "numtheme": 1,
+        "anneedition": "2025-05-28",
+        "photo": "thumbnail.png"
+    },
+    {
+        "NumLivre": 20,
+        "titrelivre": "JAVASCRIPT ",
+        "numtheme": 1,
+        "anneedition": "2025-06-15",
+        "photo": "Eloquent JavaScript.png"
+    },
+    {
+        "NumLivre": 21,
+        "titrelivre": "JAVASCIPT",
+        "numtheme": 1,
+        "anneedition": "2025-06-07",
+        "photo": "9781493225835_800.png"
+    },
+    {
+        "NumLivre": 22,
+        "titrelivre": "Riche dad & Poor Dad",
+        "numtheme": 3,
+        "anneedition": "2025-06-14",
+        "photo": "61M1eEsuSML._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "NumLivre": 23,
+        "titrelivre": "riche",
+        "numtheme": 3,
+        "anneedition": "2025-06-15",
+        "photo": "rich-dad-poor-dad-cover.png"
+    },
+    {
+        "NumLivre": 24,
+        "titrelivre": "laravel",
+        "numtheme": 1,
+        "anneedition": "2025-06-20",
+        "photo": "Screenshot 2025-06-02 214043.png"
+    }
+]
